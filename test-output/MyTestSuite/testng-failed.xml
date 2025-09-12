@@ -10,14 +10,6 @@
           <include name="initializeDriver"/>
         </methods>
       </class> <!-- pages.historyandlogs -->
-      <class name="pages.loginandmenu">
-        <methods>
-          <include name="loginTest"/>
-          <include name="tearDown"/>
-          <include name="navigatetomenu"/>
-          <include name="initializeDriver"/>
-        </methods>
-      </class> <!-- pages.loginandmenu -->
     </classes>
   </test> <!-- MyTest(failed) -->
 </suite> <!-- Failed suite [MyTestSuite] -->
