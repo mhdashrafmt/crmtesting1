@@ -1,8 +1,6 @@
 package pages;
 
 import java.time.Duration;
-import java.util.List;
-
 import org.openqa.selenium.By;
 import org.openqa.selenium.JavascriptExecutor;
 import org.openqa.selenium.WebElement;
@@ -11,9 +9,9 @@ import org.openqa.selenium.support.ui.WebDriverWait;
 import org.testng.Reporter;
 import org.testng.annotations.Test;
 
-import base.base;
+import base.Base;
 
-public class historyandlogs extends base {
+public class HistoryAndLogs extends Base {
 
     @Test(priority = 3)
     public void searchAndSelectDates() throws InterruptedException {

@@ -12,7 +12,7 @@
         <maven.compiler.target>22</maven.compiler.target>
     </properties>
 
-    <!-- Selenium BOM for version management -->
+    <!-- ✅ Selenium BOM for dependency version management -->
     <dependencyManagement>
         <dependencies>
             <dependency>
@@ -26,27 +26,34 @@
     </dependencyManagement>
 
     <dependencies>
-        <!-- Selenium Java -->
+        <!-- ✅ Selenium Core (includes most WebDriver APIs) -->
         <dependency>
             <groupId>org.seleniumhq.selenium</groupId>
             <artifactId>selenium-java</artifactId>
         </dependency>
 
-        <!-- TestNG -->
+        <!-- ✅ Selenium Support (WebDriverWait, ExpectedConditions, PageFactory, etc.) -->
+        <dependency>
+            <groupId>org.seleniumhq.selenium</groupId>
+            <artifactId>selenium-support</artifactId>
+        </dependency>
+
+        <!-- ✅ TestNG (test framework) -->
         <dependency>
             <groupId>org.testng</groupId>
             <artifactId>testng</artifactId>
             <version>7.10.2</version>
+            <scope>test</scope>
         </dependency>
 
-        <!-- WebDriverManager (latest) -->
+        <!-- ✅ WebDriverManager (auto driver binaries) -->
         <dependency>
             <groupId>io.github.bonigarcia</groupId>
             <artifactId>webdrivermanager</artifactId>
             <version>5.9.2</version>
         </dependency>
 
-        <!-- SLF4J Simple Logger -->
+        <!-- ✅ SLF4J Simple Logger (to remove StaticLoggerBinder warning) -->
         <dependency>
             <groupId>org.slf4j</groupId>
             <artifactId>slf4j-simple</artifactId>
@@ -56,7 +63,7 @@
 
     <build>
         <plugins>
-            <!-- Maven Surefire for TestNG -->
+            <!-- ✅ Maven Surefire Plugin to run TestNG -->
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-surefire-plugin</artifactId>
@@ -70,3 +77,4 @@
         </plugins>
     </build>
 </project>
+

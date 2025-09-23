@@ -103,17 +103,17 @@
                     <div class="method-list-content passed suite-MyTestSuite">
                       <span>
                         <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-MyTestSuite" title="pages.loginandmenu" class="method navigator-link" hash-for-method="loginTest">loginTest</a> <!-- method navigator-link -->
+                        <a href="#" panel-name="suite-MyTestSuite" title="pages.withoutleadvalues" class="method navigator-link" hash-for-method="createNewLead">createNewLead</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                       <span>
                         <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-MyTestSuite" title="pages.loginandmenu" class="method navigator-link" hash-for-method="navigatetomenu">navigatetomenu</a> <!-- method navigator-link -->
+                        <a href="#" panel-name="suite-MyTestSuite" title="pages.LoginAndMenu" class="method navigator-link" hash-for-method="loginTest">loginTest</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                       <span>
                         <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-MyTestSuite" title="pages.historyandlogs" class="method navigator-link" hash-for-method="searchAndSelectDates">searchAndSelectDates</a> <!-- method navigator-link -->
+                        <a href="#" panel-name="suite-MyTestSuite" title="pages.LoginAndMenu" class="method navigator-link" hash-for-method="navigateToMenu">navigateToMenu</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                     </div> <!-- method-list-content passed suite-MyTestSuite -->
@@ -131,14 +131,14 @@
           <div class="suite-MyTestSuite-class-passed">
             <div class="main-panel-header rounded-window-top">
               <img src="passed.png"/>
-              <span class="class-name">pages.historyandlogs</span>
+              <span class="class-name">pages.withoutleadvalues</span>
             </div> <!-- main-panel-header rounded-window-top -->
             <div class="main-panel-content rounded-window-bottom">
               <div class="method">
                 <div class="method-content">
-                  <a name="searchAndSelectDates">
-                  </a> <!-- searchAndSelectDates -->
-                  <span class="method-name">searchAndSelectDates</span>
+                  <a name="createNewLead">
+                  </a> <!-- createNewLead -->
+                  <span class="method-name">createNewLead</span>
                 </div> <!-- method-content -->
               </div> <!-- method -->
             </div> <!-- main-panel-content rounded-window-bottom -->
@@ -146,7 +146,7 @@
           <div class="suite-MyTestSuite-class-passed">
             <div class="main-panel-header rounded-window-top">
               <img src="passed.png"/>
-              <span class="class-name">pages.loginandmenu</span>
+              <span class="class-name">pages.LoginAndMenu</span>
             </div> <!-- main-panel-header rounded-window-top -->
             <div class="main-panel-content rounded-window-bottom">
               <div class="method">
@@ -158,9 +158,9 @@
               </div> <!-- method -->
               <div class="method">
                 <div class="method-content">
-                  <a name="navigatetomenu">
-                  </a> <!-- navigatetomenu -->
-                  <span class="method-name">navigatetomenu</span>
+                  <a name="navigateToMenu">
+                  </a> <!-- navigateToMenu -->
+                  <span class="method-name">navigateToMenu</span>
                 </div> <!-- method-content -->
               </div> <!-- method -->
             </div> <!-- main-panel-content rounded-window-bottom -->
@@ -175,12 +175,12 @@
 &lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
 &lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
 &lt;suite name=&quot;MyTestSuite&quot; guice-stage=&quot;DEVELOPMENT&quot;&gt;
-  &lt;test thread-count=&quot;5&quot; name=&quot;MyTest&quot;&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;TestRun&quot;&gt;
     &lt;classes&gt;
-      &lt;class name=&quot;pages.loginandmenu&quot;/&gt;
-      &lt;class name=&quot;pages.historyandlogs&quot;/&gt;
+      &lt;class name=&quot;pages.LoginAndMenu&quot;/&gt;
+      &lt;class name=&quot;pages.withoutleadvalues&quot;/&gt;
     &lt;/classes&gt;
-  &lt;/test&gt; &lt;!-- MyTest --&gt;
+  &lt;/test&gt; &lt;!-- TestRun --&gt;
 &lt;/suite&gt; &lt;!-- MyTestSuite --&gt;
             </pre>
           </div> <!-- main-panel-content rounded-window-bottom -->
@@ -192,7 +192,7 @@
           <div class="main-panel-content rounded-window-bottom">
             <ul>
               <li>
-                <span class="test-name">MyTest (2 classes)</span>
+                <span class="test-name">TestRun (2 classes)</span>
               </li>
             </ul>
           </div> <!-- main-panel-content rounded-window-bottom -->
@@ -220,22 +220,22 @@ data.addColumn('string', 'Class');
 data.addColumn('number', 'Time (ms)');
 data.addRows(3);
 data.setCell(0, 0, 0)
-data.setCell(0, 1, 'loginTest')
-data.setCell(0, 2, 'pages.loginandmenu')
-data.setCell(0, 3, 37233);
+data.setCell(0, 1, 'createNewLead')
+data.setCell(0, 2, 'pages.withoutleadvalues')
+data.setCell(0, 3, 26619);
 data.setCell(1, 0, 1)
-data.setCell(1, 1, 'searchAndSelectDates')
-data.setCell(1, 2, 'pages.historyandlogs')
-data.setCell(1, 3, 15628);
+data.setCell(1, 1, 'loginTest')
+data.setCell(1, 2, 'pages.LoginAndMenu')
+data.setCell(1, 3, 8941);
 data.setCell(2, 0, 2)
-data.setCell(2, 1, 'navigatetomenu')
-data.setCell(2, 2, 'pages.loginandmenu')
-data.setCell(2, 3, 1217);
+data.setCell(2, 1, 'navigateToMenu')
+data.setCell(2, 2, 'pages.LoginAndMenu')
+data.setCell(2, 3, 3464);
 window.suiteTableData['MyTestSuite']= { tableData: data, tableDiv: 'times-div-MyTestSuite'}
 return data;
 }
               </script>
-              <span class="suite-total-time">Total running time: 54 seconds</span>
+              <span class="suite-total-time">Total running time: 39 seconds</span>
               <div id="times-div-MyTestSuite">
               </div> <!-- times-div-MyTestSuite -->
             </div> <!-- times-div -->
@@ -247,27 +247,14 @@ return data;
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
             <div class="reporter-method-div">
-              <span class="reporter-method-name">searchAndSelectDates</span>
+              <span class="reporter-method-name">createNewLead</span>
               <div class="reporter-method-output-div">
-                <span class="reporter-method-output">✅ Admin Menu clicked</span>
-                <span class="reporter-method-output">✅ History & Logs opened</span>
-                <span class="reporter-method-output">✅ Search done: Test User</span>
-                <span class="reporter-method-output">🟡 Search cleared</span>
-                <span class="reporter-method-output">✅ Start date set</span>
-                <span class="reporter-method-output">✅ End date set</span>
-                <span class="reporter-method-output">🟡 Start and End dates cleared</span>
-                <span class="reporter-method-output">⚠️ User selection failed: stale element reference: stale element not found in the current frame
-  (Session info: chrome=140.0.7339.127)
-For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
-Build info: version: '4.25.0', revision: '8a8aea2337'
-System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '22.0.2'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [32bb5706896216308f7b7696db2f4b69, getElementText {id=f.B4641B1C672B77F9B41BA61F72BC991F.d.AD036BDBA80B0649A3A07DD6C07F2185.e.169}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 140.0.7339.127, chrome: {chromedriverVersion: 140.0.7339.82 (bc93617e21c3..., userDataDir: C:\Users\HP\AppData\Local\T...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59660}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59660/devtoo..., se:cdpVersion: 140.0.7339.127, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Element: [[ChromeDriver: chrome on windows (32bb5706896216308f7b7696db2f4b69)] -> xpath: //div[contains(@class,'option') or contains(@class,'-option')]]
-Session ID: 32bb5706896216308f7b7696db2f4b69</span>
-                <span class="reporter-method-output">✅ Next page arrow clicked</span>
-                <span class="reporter-method-output">✅ Browser closed</span>
+                <span class="reporter-method-output">Lead Settings opened</span>
+                <span class="reporter-method-output">✅ Default values saved successfully</span>
+                <span class="reporter-method-output">✅ Import Lead button clicked successfully</span>
+                <span class="reporter-method-output">✅ Import Lead page loaded successfully</span>
+                <span class="reporter-method-output">✅ File uploaded successfully: demo (1).xlsx</span>
+                <span class="reporter-method-output">Custom file not found at: C:\Users\HP\Downloads\without.xlsx</span>
               </div> <!-- reporter-method-output-div -->
             </div> <!-- reporter-method-div -->
           </div> <!-- main-panel-content rounded-window-bottom -->
@@ -278,11 +265,11 @@ Session ID: 32bb5706896216308f7b7696db2f4b69</span>
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
             <div class="ignored-class-div">
-              <span class="ignored-class-name">pages.historyandlogs</span>
+              <span class="ignored-class-name">pages.withoutleadvalues</span>
               <div class="ignored-methods-div">
-                <span class="ignored-method-name">initializeDriver</span>
-                <br/>
                 <span class="ignored-method-name">tearDown</span>
+                <br/>
+                <span class="ignored-method-name">initializeDriver</span>
                 <br/>
               </div> <!-- ignored-methods-div -->
             </div> <!-- ignored-class-div -->
@@ -294,32 +281,32 @@ Session ID: 32bb5706896216308f7b7696db2f4b69</span>
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
             <div class="chronological-class">
-              <div class="chronological-class-name">pages.loginandmenu</div> <!-- chronological-class-name -->
+              <div class="chronological-class-name">pages.LoginAndMenu</div> <!-- chronological-class-name -->
               <div class="configuration-suite before">
                 <span class="method-name">initializeDriver</span>
                 <span class="method-start">0 ms</span>
               </div> <!-- configuration-suite before -->
               <div class="test-method">
                 <span class="method-name">loginTest</span>
-                <span class="method-start">3752 ms</span>
+                <span class="method-start">3346 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
-                <span class="method-name">navigatetomenu</span>
-                <span class="method-start">41000 ms</span>
+                <span class="method-name">navigateToMenu</span>
+                <span class="method-start">12315 ms</span>
               </div> <!-- test-method -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
-              <div class="chronological-class-name">pages.historyandlogs</div> <!-- chronological-class-name -->
+              <div class="chronological-class-name">pages.withoutleadvalues</div> <!-- chronological-class-name -->
               <div class="test-method">
-                <span class="method-name">searchAndSelectDates</span>
-                <span class="method-start">42226 ms</span>
+                <span class="method-name">createNewLead</span>
+                <span class="method-start">15785 ms</span>
               </div> <!-- test-method -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
-              <div class="chronological-class-name">pages.loginandmenu</div> <!-- chronological-class-name -->
+              <div class="chronological-class-name">pages.LoginAndMenu</div> <!-- chronological-class-name -->
               <div class="configuration-suite after">
                 <span class="method-name">tearDown</span>
-                <span class="method-start">57929 ms</span>
+                <span class="method-start">42449 ms</span>
               </div> <!-- configuration-suite after -->
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->

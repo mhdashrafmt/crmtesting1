@@ -12,7 +12,7 @@ import org.testng.annotations.BeforeSuite;
 
 import io.github.bonigarcia.wdm.WebDriverManager;
 
-public class base {
+public class Base {
 	
 	protected static WebDriver driver;   // static
 	 protected static WebDriverWait wait;
@@ -24,6 +24,8 @@ public class base {
 
 	    // Create ChromeOptions
 	    ChromeOptions options = new ChromeOptions();
+	    options.setBinary("C:\\Users\\HP\\Desktop\\selinium\\chrome for testing\\chrome-win64\\chrome.exe");
+
 
 	    // Disable Chrome password manager leak detection popup (optional)
 	    HashMap<String, Object> prefs = new HashMap<>();

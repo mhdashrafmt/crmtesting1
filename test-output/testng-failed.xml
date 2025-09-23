@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
 <suite name="Failed suite [MyTestSuite]" guice-stage="DEVELOPMENT">
-  <test thread-count="5" name="MyTest(failed)">
+  <test thread-count="5" name="TestRun(failed)">
     <classes>
-      <class name="pages.historyandlogs">
+      <class name="pages.importlead">
         <methods>
           <include name="tearDown"/>
-          <include name="searchAndSelectDates"/>
+          <include name="createNewLead"/>
           <include name="initializeDriver"/>
         </methods>
-      </class> <!-- pages.historyandlogs -->
+      </class> <!-- pages.importlead -->
     </classes>
-  </test> <!-- MyTest(failed) -->
+  </test> <!-- TestRun(failed) -->
 </suite> <!-- Failed suite [MyTestSuite] -->
